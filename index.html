@@ -246,11 +246,11 @@
           unidades + (unidades === 1 ? ' producto' : ' productos') + ' · ' + total.toFixed(2).replace('.', ',') + ' €';
 
         // ---- EJERCICIO: descomenta para enviar el evento add_to_cart a GA4 ----
-        // gtag('event', 'add_to_cart', {
-        //   currency: 'EUR',
-        //   value: parseFloat(btn.dataset.price),
-        //   items: [{ item_id: btn.dataset.itemId, item_name: btn.dataset.itemName, price: parseFloat(btn.dataset.price), quantity: 1 }]
-        // });
+                gtag('event', 'add_to_cart', {
+          currency: 'EUR',
+          value: parseFloat(btn.dataset.price),
+          items: [{ item_id: btn.dataset.itemId, item_name: btn.dataset.itemName, price: parseFloat(btn.dataset.price), quantity: 1 }]
+        });
       });
     });
   </script>
